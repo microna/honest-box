@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playball&family=Open+Sans:wght@400;600&display=swap');
+
+body {
+  font-family: 'Open Sans', sans-serif;
+}
+
+section {
+  height: 100dvh;
+}
+
+main,
+h1 {
+  font-size: 4rem;
+}
+
+.hero {
+  background-image: url('./assets/heromain.png');
+  background-size: contain;
+  background-position: top right;
+  background-repeat: no-repeat;
+}
+
+.hero {
+  background-size: 756px 661px;
+}
+
+.contact {
+  background-position: center center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .contact {
+    background-size: cover;
+  }
+
+  .hero {
+    height: 90dvh;
+    background-size: 65%;
+  }
+}
+
+@media (max-width: 640px) {
+  /* .hero-content p {
+    width: 65%;
+  } */
+
+  .hero-content h1 {
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 640px) {
+
+
+  .hero-content h1 {
+    max-width: 75%;
+    font-size: 48px;
+  }
+
+  .hero-content p {
+    width: 100%;
+  }
+}
